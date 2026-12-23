@@ -1,36 +1,35 @@
-# Credits and sources
+# Credits & Sources
 
-[Artbook](README.md) · [Terms of use](LICENSE.md)
+[Artbook](README.md) · [Terms of Use](LICENSE.md)
 
 ## Claude
 
-### Original character design
+### Original Character Design
 
-**[ZipZipPipe](https://www.pixiv.net/users/18604994)** · [Pixiv collection, page 3](https://www.pixiv.net/artworks/148186519)
+**[ZipZipPipe](https://www.pixiv.net/users/18604994)** · [Original collection on Pixiv, image 3](https://www.pixiv.net/artworks/148186519)
 
-The artist asks for credit and prohibits commercial use.\
-The separate CC BY-NC-SA 4.0 statement in that note specifically discusses DeepSeek.\
-We do not attribute that license to ZipZipPipe’s Claude design.
+ZipZipPipe requires attribution and prohibits commercial use.\
+The CC BY-NC-SA 4.0 notice in the collection description refers specifically to DeepSeek.
 
-This repository contains the OrangeOrca edition only.
+### OrangeOrca Edition
 
-### OrangeOrca edition
+**[OrangeOrca](https://x.com/OrangeOrcaDraws)** · [Design Notes](README.md#design-breakdown) · [Character Views](README.md#character-views)
 
-**[OrangeOrca](https://x.com/OrangeOrcaDraws)** · [Design notes in nine editions](README.md#design-breakdown) · [Four views](claude/four-views.png)
+OrangeOrca used AI-assisted illustration and refined the curls, embroidery and floral ornaments.\
+The side and rear views include adjustments to the angle of the hair ornament.
 
-This fan interpretation uses AI-assisted illustration and local editing.\
-Work on this edition included refining the curls, embroidery and flower ornaments, adjusting how the hair ornament appears in profile and from behind, and arranging the four views.
+OrangeOrca prepared the four-view sheet, six enlarged details, multilingual commentary and page layouts.\
+The commentary reflects OrangeOrca’s interpretation of the design.
 
-The six close-ups, multilingual commentary and page layouts explain this interpretation.\
-They do not speak for the original artist or Anthropic.
+### Sample Credit
 
-### Sample credit
+The following credit is for an unchanged, noncommercial reproduction.\
+For an adaptation, replace the final line with a description of the changes and retain any previous modification notices.
 
-For a noncommercial share, include the source of the sheet where reasonably practicable.\
-Replace the last sentence with an accurate description if you made changes.\
-Keep any earlier modification notices.
+> Claude — Original character design by ZipZipPipe (<https://www.pixiv.net/artworks/148186519>).\
+> Character sheets and design notes by OrangeOrca (<https://github.com/OrangeOrcaDraws/llm-girls>).\
+> CC BY-NC-SA 4.0 applies only to contributions that OrangeOrca has the right to license (<https://creativecommons.org/licenses/by-nc-sa/4.0/>).\
+> Reproduced without further changes.
 
-> Claude · Original character design by ZipZipPipe (<https://www.pixiv.net/artworks/148186519>).\
-> Fan adaptation and design sheets by OrangeOrca (<https://github.com/OrangeOrcaDraws/llm-girls>).\
-> OrangeOrca contributions only, where licensable, under CC BY-NC-SA 4.0 (<https://creativecommons.org/licenses/by-nc-sa/4.0/>).\
-> Shared without further changes.
+When sharing a sheet, please retain the visible credits where possible.\
+On X, native reposts and quote posts are preferred but optional.

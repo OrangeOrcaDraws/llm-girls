@@ -2,25 +2,17 @@
 <p align="center"><strong>Fine Lines &amp; Flat Colors</strong><br>
 <em>An OrangeOrca Edition</em></p>
 
-I’ve always had a soft spot for fine lines and flat colors.\
-The more I drew these girls, the more I found myself imagining what each of them might be like.
-
-For this little artbook, I went back to their original designs and the colors and symbols I knew from using each model.\
-What I enjoyed most was finding a place for those details in the clothes each girl might wear.
+I use fine linework and flat colors to reinterpret the original character designs.\
+Each chapter pairs four character views with notes on the colors, motifs and details of the costume.
 
 <p align="center"><em>The Collection</em></p>
 <p align="center"><strong><a href="#claude">Claude</a></strong>　·　GPT　·　Gemini　·　DeepSeek　·　Grok　·　Qwen　·　Mistral</p>
-<p align="center"><em>Each girl gets a chapter here after her debut on <a href="https://x.com/OrangeOrcaDraws">X</a>.</em></p>
+<p align="center"><em>New chapters follow each character’s debut on <a href="https://x.com/OrangeOrcaDraws">X</a>.</em></p>
 
 ## Claude
 
-I’ve always pictured Claude as a kind, clever girl who loves poetry and has a hint of melancholy about her.
-
-I wanted her dress to feel a little old-fashioned.\
-I borrowed the terracotta orange of Claude’s logo for her curls and worked its starburst into the embroidery on her shoulders.
-
-With the tips rounded off, the starburst became a flower.\
-By the time I reached the hem of her dress, that one flower had grown into a whole garden.
+The terracotta curls echo the color of the Claude logo.\
+The starburst on Claude’s shoulders reappears as a flower in her hair, at her collar and on her sash.
 
 ### Design Breakdown
 
@@ -34,19 +26,14 @@ By the time I reached the hem of her dress, that one flower had grown into a who
 
 [![Claude in an ivory gown with terracotta curls, shown from the front, three-quarter angle, side and back.](claude/four-views.png)](claude/four-views.png)
 
-*Original character design by [ZipZipPipe](https://www.pixiv.net/users/18604994) · [Pixiv, page 3](https://www.pixiv.net/artworks/148186519)*
-
 ---
 
-### Credits & Sharing
+### Credits & Licensing
 
-I made these sheets with AI-assisted illustration, local edits and custom layouts.
+**Original character design** · [ZipZipPipe](https://www.pixiv.net/artworks/148186519)\
+**AI-assisted illustration, design notes and layout** · [OrangeOrca](https://x.com/OrangeOrcaDraws)
 
-You’re welcome to share them and make noncommercial fan works under the [terms of use](LICENSE.md).\
-ZipZipPipe asks for credit and prohibits commercial use.\
-CC BY-NC-SA 4.0 covers only the contributions OrangeOrca has the right to license.
+ZipZipPipe requires attribution and prohibits commercial use.\
+[CC BY-NC-SA 4.0](LICENSE.md) applies only to contributions that OrangeOrca has the right to license.
 
-Please keep the credits visible when sharing a sheet.\
-On X, a repost or quote is always appreciated.
-
-[Credits & Sources](CREDITS.md) · [Copy a credit line](CREDITS.md#sample-credit) · [Terms of Use](LICENSE.md) · [OrangeOrca on X](https://x.com/OrangeOrcaDraws)
+[Credits & Sources](CREDITS.md) · [Sample Credit](CREDITS.md#sample-credit) · [Terms of Use](LICENSE.md) · [OrangeOrca on X](https://x.com/OrangeOrcaDraws)

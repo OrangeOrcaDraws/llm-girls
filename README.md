@@ -27,7 +27,7 @@ By the time I reached the hem of her dress, that one flower had grown into a who
 [![Six details of Claude’s design, from the terracotta curls and embroidered shoulders to the laced cuffs, flower pins, gold buttons and trailing vines along the hem.](claude/design-en.png)](claude/design-en.png)
 
 <p align="center"><strong>Design Notes</strong><br>
-<a href="claude/design-en.png">English</a>　·　<a href="claude/design-zh.png">简体中文</a>　·　<a href="claude/design-ja.png">日本語</a>　·　<a href="claude/design-ko.png">한국어</a><br>
+<a href="claude/design-en.png">English</a>　·　<a href="claude/design-zh.png">简体中文</a>　·　<a href="claude/design-zh-tw.png">繁體中文</a>　·　<a href="claude/design-ja.png">日本語</a>　·　<a href="claude/design-ko.png">한국어</a><br>
 <a href="claude/design-es.png">Español</a>　·　<a href="claude/design-fr.png">Français</a>　·　<a href="claude/design-de.png">Deutsch</a>　·　<a href="claude/design-pt-br.png">Português do Brasil</a></p>
 
 ### Character Views

@@ -16,7 +16,7 @@ This repository contains the OrangeOrca edition only.
 
 ### OrangeOrca edition
 
-**[OrangeOrca](https://x.com/OrangeOrcaDraws)** · [Design notes in eight languages](README.md#design-breakdown) · [Four views](claude/four-views.png)
+**[OrangeOrca](https://x.com/OrangeOrcaDraws)** · [Design notes in nine editions](README.md#design-breakdown) · [Four views](claude/four-views.png)
 
 This fan interpretation uses AI-assisted illustration and local editing.\
 Work on this edition included refining the curls, embroidery and flower ornaments, adjusting how the hair ornament appears in profile and from behind, and arranging the four views.

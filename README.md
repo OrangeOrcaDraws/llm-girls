@@ -1,43 +1,52 @@
-# LLM Girls — Fine Lines & Flat Colors
+<h1 align="center">LLM Girls</h1>
+<p align="center"><strong>Fine Lines &amp; Flat Colors</strong><br>
+<em>An OrangeOrca Edition</em></p>
 
-*An OrangeOrca Edition* · [Credits](CREDITS.md) · [Terms of use](LICENSE.md)
+I’ve always had a soft spot for fine lines and flat colors.\
+The more I drew these girls, the more I found myself imagining what each of them might be like.
+
+For this little artbook, I went back to their original designs and the colors and symbols I knew from using each model.\
+What I enjoyed most was finding a place for those details in the clothes each girl might wear.
+
+<p align="center"><em>The Collection</em></p>
+<p align="center"><strong><a href="#claude">Claude</a></strong>　·　GPT　·　Gemini　·　DeepSeek　·　Grok　·　Qwen　·　Mistral</p>
+<p align="center"><em>Each girl gets a chapter here after her debut on <a href="https://x.com/OrangeOrcaDraws">X</a>.</em></p>
 
 ## Claude
 
-Look closely at the little star on Claude’s shoulder.\
-Round off its rays and you’ll find the same shape in the flowers in her hair, at her collar and on her sash.
+I’ve always pictured Claude as a kind, clever girl who loves poetry and has a hint of melancholy about her.
+
+I wanted her dress to feel a little old-fashioned.\
+I borrowed the terracotta orange of Claude’s logo for her curls and worked its starburst into the embroidery on her shoulders.
+
+With the tips rounded off, the starburst became a flower.\
+By the time I reached the hem of her dress, that one flower had grown into a whole garden.
+
+### Design Breakdown
 
 [![Six details of Claude’s design, from the terracotta curls and embroidered shoulders to the laced cuffs, flower pins, gold buttons and trailing vines along the hem.](claude/design-en.png)](claude/design-en.png)
 
-## Design notes in eight languages
+<p align="center"><strong>Design Notes</strong><br>
+<a href="claude/design-en.png">English</a>　·　<a href="claude/design-zh.png">简体中文</a>　·　<a href="claude/design-ja.png">日本語</a>　·　<a href="claude/design-ko.png">한국어</a><br>
+<a href="claude/design-es.png">Español</a>　·　<a href="claude/design-fr.png">Français</a>　·　<a href="claude/design-de.png">Deutsch</a>　·　<a href="claude/design-pt-br.png">Português do Brasil</a></p>
 
-[English](claude/design-en.png) · [Simplified Chinese](claude/design-zh.png) · [Japanese](claude/design-ja.png) · [Korean](claude/design-ko.png) · [Spanish](claude/design-es.png) · [French](claude/design-fr.png) · [German](claude/design-de.png) · [Brazilian Portuguese](claude/design-pt-br.png)
-
-Each link opens a full-size PNG (3420 × 2120).\
-Pick a language above to read the notes or save a copy.
-
-## Four views
+### Character Views
 
 [![Claude in an ivory gown with terracotta curls, shown from the front, three-quarter angle, side and back.](claude/four-views.png)](claude/four-views.png)
 
-[Open the four views at full size](claude/four-views.png) · PNG · 4320 × 2240
+*Original character design by [ZipZipPipe](https://www.pixiv.net/users/18604994) · [Pixiv, page 3](https://www.pixiv.net/artworks/148186519)*
 
-## Credits and sharing
+---
 
-[ZipZipPipe](https://www.pixiv.net/users/18604994) created the original character design.\
-You’ll find Claude on **page 3** of [the original Pixiv collection](https://www.pixiv.net/artworks/148186519).
+### Credits & Sharing
 
-I made these fan reference sheets with AI-assisted illustration, local edits and custom layouts.
+I made these sheets with AI-assisted illustration, local edits and custom layouts.
 
-You’re welcome to share this edition and make noncommercial fan work under these [terms](LICENSE.md).\
-ZipZipPipe asks for credit and prohibits commercial use.
+You’re welcome to share them and make noncommercial fan works under the [terms of use](LICENSE.md).\
+ZipZipPipe asks for credit and prohibits commercial use.\
+CC BY-NC-SA 4.0 covers only the contributions OrangeOrca has the right to license.
 
-**CC BY-NC-SA 4.0 covers only the contributions OrangeOrca has the right to license.**\
-The [source notes](CREDITS.md) explain the distinction.
-
-If you post a sheet, please keep the credits visible.\
-A link back to this collection helps people find the other languages.
-
+Please keep the credits visible when sharing a sheet.\
 On X, a repost or quote is always appreciated.
 
-[OrangeOrca on X](https://x.com/OrangeOrcaDraws) · [Copy a credit line](CREDITS.md#sample-credit)
+[Credits & Sources](CREDITS.md) · [Copy a credit line](CREDITS.md#sample-credit) · [Terms of Use](LICENSE.md) · [OrangeOrca on X](https://x.com/OrangeOrcaDraws)

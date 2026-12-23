@@ -30,8 +30,8 @@ The starburst on Claude’s shoulders reappears as a flower in her hair, at her 
 
 ### Credits & Licensing
 
-**Original character design** · [ZipZipPipe](https://www.pixiv.net/artworks/148186519)\
-**AI-assisted illustration, design notes and layout** · [OrangeOrca](https://x.com/OrangeOrcaDraws)
+**Original Character Design** · [ZipZipPipe](https://www.pixiv.net/artworks/148186519)\
+**Character Adaptation, Design Notes & Layout** · [OrangeOrca](https://x.com/OrangeOrcaDraws)
 
 ZipZipPipe requires attribution and prohibits commercial use.\
 [CC BY-NC-SA 4.0](LICENSE.md) applies only to contributions that OrangeOrca has the right to license.

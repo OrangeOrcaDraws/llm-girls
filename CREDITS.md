@@ -15,7 +15,9 @@ The CC BY-NC-SA 4.0 notice in the collection description refers specifically to 
 
 **[OrangeOrca](https://x.com/OrangeOrcaDraws)** · [Design Notes](README.md#design-breakdown) · [Character Views](README.md#character-views)
 
-OrangeOrca used AI-assisted illustration and refined the curls, embroidery and floral ornaments.\
+This edition was produced using AI-assisted illustration and digital editing.
+
+OrangeOrca refined the curls, embroidery and floral ornaments.\
 The side and rear views include adjustments to the angle of the hair ornament.
 
 OrangeOrca prepared the four-view sheet, six enlarged details, multilingual commentary and page layouts.\

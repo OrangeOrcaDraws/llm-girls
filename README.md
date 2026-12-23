@@ -2,8 +2,9 @@
 <p align="center"><strong>Fine Lines &amp; Flat Colors</strong><br>
 <em>An OrangeOrca Edition</em></p>
 
-I use fine linework and flat colors to reinterpret the original character designs.\
-Each chapter pairs four character views with notes on the colors, motifs and details of the costume.
+A collection of character designs inspired by large language models.
+
+Each chapter features a four-view character sheet and an illustrated breakdown of the colors, costume and motifs behind each design.
 
 <p align="center"><em>The Collection</em></p>
 <p align="center"><strong><a href="#claude">Claude</a></strong>　·　GPT　·　Gemini　·　DeepSeek　·　Grok　·　Qwen　·　Mistral</p>

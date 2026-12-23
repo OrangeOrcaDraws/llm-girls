@@ -32,7 +32,8 @@ I made these fan reference sheets with AI-assisted illustration, local edits and
 You’re welcome to share this edition and make noncommercial fan work under these [terms](LICENSE.md).\
 ZipZipPipe asks for credit and prohibits commercial use.
 
-**CC BY-NC-SA 4.0 covers only the contributions OrangeOrca has the right to license.** The [source notes](CREDITS.md) explain the distinction.
+**CC BY-NC-SA 4.0 covers only the contributions OrangeOrca has the right to license.**\
+The [source notes](CREDITS.md) explain the distinction.
 
 If you post a sheet, please keep the credits visible.\
 A link back to this collection helps people find the other languages.

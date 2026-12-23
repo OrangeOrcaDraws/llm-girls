@@ -30,7 +30,7 @@ For a noncommercial share, include the source of the sheet where reasonably prac
 Replace the last sentence with an accurate description if you made changes.\
 Keep any earlier modification notices.
 
-> Claude · Original character design by ZipZipPipe (https://www.pixiv.net/artworks/148186519).\
-> Fan adaptation and design sheets by OrangeOrca (https://github.com/OrangeOrcaDraws/llm-girls).\
-> OrangeOrca contributions only, where licensable, under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).\
+> Claude · Original character design by ZipZipPipe (<https://www.pixiv.net/artworks/148186519>).\
+> Fan adaptation and design sheets by OrangeOrca (<https://github.com/OrangeOrcaDraws/llm-girls>).\
+> OrangeOrca contributions only, where licensable, under CC BY-NC-SA 4.0 (<https://creativecommons.org/licenses/by-nc-sa/4.0/>).\
 > Shared without further changes.

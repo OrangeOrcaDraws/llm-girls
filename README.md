@@ -7,7 +7,7 @@ A collection of character designs inspired by large language models.
 Each chapter features a four-view character sheet and an illustrated breakdown of the colors, costume and motifs behind each design.
 
 <p align="center"><em>The Collection</em></p>
-<p align="center"><strong><a href="#claude">Claude</a></strong>　·　GPT　·　Gemini　·　DeepSeek　·　Grok　·　Qwen　·　Mistral</p>
+<p align="center"><strong><a href="#claude">Claude</a></strong>　·　<strong><a href="#gpt">GPT</a></strong>　·　Gemini　·　DeepSeek　·　Grok　·　Qwen　·　Mistral</p>
 <p align="center"><em>New chapters follow each character’s debut on <a href="https://x.com/OrangeOrcaDraws">X</a>.</em></p>
 
 ## Claude
@@ -26,6 +26,23 @@ The starburst on Claude’s shoulders reappears as a flower in her hair, at her 
 ### Character Views
 
 [![Claude in an ivory gown with terracotta curls, shown from the front, three-quarter angle, side and back.](claude/four-views.png)](claude/four-views.png)
+
+## GPT
+
+A white dragon in a silver-white gown, with scalloped sleeves that echo the edges of her wings.\
+The silver knot beneath her horn appears again at her waist and on the toes of her shoes.
+
+### Design Breakdown
+
+[![GPT with six enlarged details showing her horn and pointed ear, silver-white hair, layered sleeves, knotted hair ornament, waist chains and shoes.](gpt/design-en.png)](gpt/design-en.png)
+
+<p align="center"><strong>Design Notes</strong><br>
+<a href="gpt/design-en.png">English</a>　·　<a href="gpt/design-zh.png">简体中文</a>　·　<a href="gpt/design-zh-tw.png">繁體中文</a>　·　<a href="gpt/design-ja.png">日本語</a>　·　<a href="gpt/design-ko.png">한국어</a><br>
+<a href="gpt/design-es.png">Español</a>　·　<a href="gpt/design-fr.png">Français</a>　·　<a href="gpt/design-de.png">Deutsch</a>　·　<a href="gpt/design-pt-br.png">Português do Brasil</a></p>
+
+### Character Views
+
+[![GPT in a white gown with pale wings and a scaled tail, shown from the front, three-quarter angle, side and back.](gpt/four-views.png)](gpt/four-views.png)
 
 ---
 

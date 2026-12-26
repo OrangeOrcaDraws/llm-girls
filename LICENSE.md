@@ -9,7 +9,7 @@ The license covers only the copyright and similar rights that OrangeOrca holds a
 It applies to original commentary, creative arrangement and modifications to the artwork to the extent that these contributions are legally protected.\
 The [full license text](LICENSES/CC-BY-NC-SA-4.0.txt) governs those rights.
 
-The underlying Claude and GPT character designs by [ZipZipPipe](https://www.pixiv.net/artworks/148186519) are excluded from this grant.\
+The underlying Claude, GPT and Gemini character designs by [ZipZipPipe](https://www.pixiv.net/artworks/148186519) are excluded from this grant.\
 ZipZipPipe requires attribution and prohibits commercial use.
 
 This grant does not cover third-party artwork, names, logos or trademark rights.\

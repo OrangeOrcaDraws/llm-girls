@@ -7,7 +7,7 @@ A collection of character designs inspired by large language models.
 Each chapter features a four-view character sheet and an illustrated breakdown of the colors, costume and motifs behind each design.
 
 <p align="center"><em>The Collection</em></p>
-<p align="center"><strong><a href="#claude">Claude</a></strong>　·　<strong><a href="#gpt">GPT</a></strong>　·　Gemini　·　DeepSeek　·　Grok　·　Qwen　·　Mistral</p>
+<p align="center"><strong><a href="#claude">Claude</a></strong>　·　<strong><a href="#gpt">GPT</a></strong>　·　<strong><a href="#gemini">Gemini</a></strong>　·　DeepSeek　·　Grok　·　Qwen　·　Mistral</p>
 <p align="center"><em>New chapters follow each character’s debut on <a href="https://x.com/OrangeOrcaDraws">X</a>.</em></p>
 
 ## Claude
@@ -43,6 +43,23 @@ The silver knot beneath her horn appears again at her waist and on the toes of h
 ### Character Views
 
 [![GPT in a white gown with pale wings and a scaled tail, shown from the front, three-quarter angle, side and back.](gpt/four-views.png)](gpt/four-views.png)
+
+## Gemini
+
+Gemini’s long curls fade from blue to lavender, the colors of her early icon.\
+A four-color star sits beside one of her twin buns. A fine gold chain joins the two unequal panels of her skirt.
+
+### Design Breakdown
+
+[![Gemini’s two eye colors, blue and lavender curls, fluffy tail, star hair clip, asymmetric skirt and striped platform shoes.](gemini/design-en.png)](gemini/design-en.png)
+
+<p align="center"><strong>Design Notes</strong><br>
+<a href="gemini/design-en.png">English</a>　·　<a href="gemini/design-zh.png">简体中文</a>　·　<a href="gemini/design-zh-tw.png">繁體中文</a>　·　<a href="gemini/design-ja.png">日本語</a>　·　<a href="gemini/design-ko.png">한국어</a><br>
+<a href="gemini/design-es.png">Español</a>　·　<a href="gemini/design-fr.png">Français</a>　·　<a href="gemini/design-de.png">Deutsch</a>　·　<a href="gemini/design-pt-br.png">Português do Brasil</a></p>
+
+### Character Views
+
+[![Gemini with cat ears and a long tail, shown from the front, three-quarter angle, side and back.](gemini/four-views.png)](gemini/four-views.png)
 
 ---
 

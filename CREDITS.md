@@ -28,6 +28,12 @@ The side and rear views include adjustments to the angle of the hair ornament.
 
 OrangeOrca adapted the silver-white gown, wing-shaped sleeves and knot ornaments for the four views.
 
+### Gemini
+
+[Design Notes](README.md#design-breakdown-2) · [Character Views](README.md#character-views-2)
+
+OrangeOrca adapted the blue-to-lavender curls, four-color star ornaments, layered skirt and striped platform shoes for the four views.
+
 ## Layout and Commentary
 
 For each character, OrangeOrca prepared the four-view sheet, six enlarged details, multilingual commentary and page layouts.\
